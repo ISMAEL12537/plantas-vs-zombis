@@ -98,3 +98,9 @@ Prueba especialmente la selección de semillas en niveles nocturnos y de piscina
 - FPS de dibujo: contador medido por intervalos de un segundo. No es una certificación de rendimiento; baja durante pausa. Guarda el valor en partidas reales para comparar perfiles. Se conserva el motor y el arte previo; no se declara una renovación integral de sprites ni fondos.
 - Verificación local: ejecuta `scripts\verificar-windows.cmd` desde la terminal de Windows (o ejecuta individualmente `npm.cmd install`, `npm.cmd test`, `npm.cmd run lint`, `npm.cmd run build`). No desactives políticas de seguridad. Si falla, registra el error exacto. Prueba los nuevos modos, reinicio tras varias rondas, toque y persistencia antes de sincronizar o empaquetar Android.
 - Pendiente: jefe final con comportamiento propio, nuevos personajes y animaciones, fondos independientes, pruebas de navegador de los 50 niveles, sincronización de cuenta y APK real. Se comprobaron sintaxis y pruebas de reglas; no compilación completa.
+
+## V8.0 — arte y renderizado
+- Nueve atlas WebP de ataque (8 fotogramas cada uno). El motor selecciona caminar o comer según `isEating`; la animación usa el reloj de simulación y respeta pausa y ralentización.
+- Tejado con fondo independiente generado en Canvas (cielo, silueta urbana y superficie de tejas), sin reutilizar el jardín.
+- Gradiente de niebla reutilizado hasta cambio de tamaño, caché de escenario invalidada también al cargar textura, orden de dibujo por carril sin ordenar globalmente.
+- Se conservan reglas, guardado, niveles y modos de V7. No se afirma equivalencia artística con el original ni rendimiento medido en dispositivos reales.
