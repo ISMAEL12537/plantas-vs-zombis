@@ -39,3 +39,6 @@
   .game-shell[data-touch="true"] .touch-stage .battle-tray, .game-shell[data-touch="true"] .touch-stage .battle-controls { filter: none; }
   .game-shell[data-touch="true"] .touch-stage .battle-tray button, .game-shell[data-touch="true"] .touch-stage .battle-controls button { box-shadow: 0 3px 0 #291f13; }
 }
+
+/* Presentation controls */
+.presentation-button{display:block;width:100%;padding:8px 10px;margin:4px 0 6px;background:linear-gradient(#f6d886,#c69339);border:2px solid #785224;border-radius:7px;color:#332309;font-weight:900;font-size:15px;text-shadow:none;cursor:pointer;box-shadow:0 2px #583b1e}.presentation-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.presentation-grid button{min-height:48px;padding:12px;background:#e4d1a5;border:2px solid #a98851;border-radius:8px;color:#3e351d;font-weight:bold;cursor:pointer}.presentation-grid button:first-child{grid-column:1/-1;background:#446a31;color:#fff5cd}.portrait-menu .presentation-grid{grid-template-columns:1fr}.portrait-menu .presentation-button{min-height:44px}
