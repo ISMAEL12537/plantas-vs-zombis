@@ -1,0 +1,41 @@
+/* Mobile V15: touch targets, short landscape screens and portrait menus. */
+.game-shell { height: 100%; height: 100dvh; overscroll-behavior: none; }
+.game-shell[data-touch="true"] { -webkit-user-select: none; user-select: none; }
+.game-shell[data-touch="true"] .game-safe-area { background: radial-gradient(ellipse at center,#41682d,#142a12 85%); }
+.game-shell[data-touch="true"] .touch-stage .battle-tray { left: 6px; top: 5px; gap: 6px; }
+.game-shell[data-touch="true"] .touch-stage .seed-bank { gap: 4px; padding: 4px; }
+.game-shell[data-touch="true"] .touch-stage .battle-seed { width: 88px; height: 113px; }
+.game-shell[data-touch="true"] .touch-stage .battle-seed img { width: 63px; height: 63px; }
+.game-shell[data-touch="true"] .touch-stage .battle-seed span { font-size: 22px; }
+.game-shell[data-touch="true"] .touch-stage .sun-bank { min-width: 83px; }
+.game-shell[data-touch="true"] .touch-stage .sun-bank svg { width: 52px; height: 52px; }
+.game-shell[data-touch="true"] .touch-stage .battle-shovel { width: 88px; height: 88px; }
+.game-shell[data-touch="true"] .touch-stage .battle-controls { top: 6px; right: 6px; gap: 5px; }
+.game-shell[data-touch="true"] .touch-stage .battle-controls button { min-width: 80px; min-height: 85px; padding: 7px; }
+.game-shell[data-touch="true"] .touch-stage .battle-controls button:last-child { min-width: 91px; font-size: 21px; }
+.game-shell[data-touch="true"] .touch-stage .battle-controls button svg { width: 34px; height: 34px; flex-shrink: 0; }
+.game-shell[data-touch="true"] .touch-stage .battle-tray > div:not(.seed-bank) { font-size: 20px; }
+.game-shell[data-touch="true"] .touch-stage .battle-fps { font-size: 18px; }
+.game-shell[data-touch="true"] .touch-stage .battle-progress > span { font-size: 25px; }
+.game-shell[data-touch="true"] .touch-stage .seed-catalog button, .game-shell[data-touch="true"] .touch-stage .seed-select-panel footer button { min-height: 88px; }
+.game-shell[data-touch="true"] .touch-stage .seed-select-panel header button { min-height: 80px; }
+.game-shell[data-touch="true"] .touch-stage .seed-select-panel > div:nth-of-type(2) { min-height: 87px; flex-shrink: 0; }
+.game-shell[data-touch="true"] .touch-stage .seed-select-panel > div:nth-of-type(2) button { height: 78px; }
+.game-shell[data-touch="true"] .touch-stage .seed-catalog, .game-shell[data-touch="true"] .touch-stage .seed-enemies, .game-shell[data-touch="true"] .touch-stage .garden-dialog { -webkit-overflow-scrolling: touch; }
+.game-shell[data-touch="true"] .touch-stage .garden-dialog { overscroll-behavior: contain; }
+.game-shell[data-touch="true"] .touch-stage:not(.portrait-menu) .garden-tools button { min-height: 84px; }
+.game-shell[data-touch="true"] .touch-stage:not(.portrait-menu) .stone-action { min-height: 62px; }
+.game-shell[data-touch="true"] .touch-stage:not(.portrait-menu) .stone-primary { min-height: 85px; }
+.game-shell[data-touch="true"] .touch-stage:not(.portrait-menu) .garden-monument { gap: 6px; padding-top: 48px; }
+.game-shell[data-touch="true"] .touch-stage:not(.portrait-menu) .stone-cap { top: 21px; }
+.game-shell[data-touch="true"] .touch-stage:not(.portrait-menu) .tutorial-link { min-height: 47px; }
+.portrait-menu .garden-menu { box-sizing: border-box; overflow-x: hidden; min-height: 0; padding-bottom: 28px; }
+.portrait-menu .garden-monument { box-sizing: border-box; }
+.portrait-menu .garden-tools button, .portrait-menu .stone-action { min-height: 52px; }
+.portrait-menu .garden-dialog { max-height: min(90%, 720px); box-sizing: border-box; }
+.rotate-screen { box-sizing: border-box; }
+.rotate-screen button { min-height: 52px; }
+@media (pointer:coarse) and (orientation:landscape) {
+  .game-shell[data-touch="true"] .touch-stage .battle-tray, .game-shell[data-touch="true"] .touch-stage .battle-controls { filter: none; }
+  .game-shell[data-touch="true"] .touch-stage .battle-tray button, .game-shell[data-touch="true"] .touch-stage .battle-controls button { box-shadow: 0 3px 0 #291f13; }
+}
